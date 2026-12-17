@@ -34,7 +34,6 @@ Caught **data leakage** that inflated R² from 0.16 to 0.85, and tuned the decis
 | Project | Topic |
 |---|---|
 | [Spam Classifier](https://github.com/kaancagan/Spam-Classifier-Using-Naive-Bayes) | Text classification with Naive Bayes |
-| [CIFAR-10](https://github.com/kaancagan/Deep_Neural_Networks_-CIFAR_10) | Image classification with neural networks |
 | [Movie Recommender](https://github.com/kaancagan/Movie_Recommender_System) | Recommendation system |
 
 #### 🎓 Training
