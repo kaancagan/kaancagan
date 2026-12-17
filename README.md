@@ -14,9 +14,9 @@ Used LLMs to turn manual test descriptions into automated test scripts, learning
 `Python` `LLMs` `NLP` `Flask` `pandas`
 
 **Data Science Intern · MERSYS LLC** (New Jersey, USA · remote) · Mar 2023 – Aug 2023
-- **Order forecasting:** time-series model forecasting daily order volumes two weeks ahead, with prediction uncertainty, served through an API endpoint → [repo](https://github.com/kaancagan/time-series-order-forecasting)
-- **Loan-default risk:** XGBoost classification on the HMEQ dataset, plus a Streamlit interface for checking risk before applying → [repo](https://github.com/kaancagan/HMEQ_classification_Xgboost)
-- **House-price prediction:** feature engineering and hyperparameter tuning → [repo](https://github.com/kaancagan/Ames_Housing_project)
+- **Order forecasting:** SARIMAX model forecasting daily orders with 95 % prediction intervals (MAE 3.5 orders/day), served through a Flask app → [repo](https://github.com/kaancagan/time-series-order-forecasting)
+- **Loan-default risk:** XGBoost model catching 74 % of defaulters at 89 % precision (HMEQ dataset), plus a Streamlit interface → [repo](https://github.com/kaancagan/HMEQ_classification_Xgboost)
+- **House-price prediction:** neural-network regression on 79 property features (Keras, early stopping) → [repo](https://github.com/kaancagan/Ames_Housing_project)
 - **Synthetic data & dashboards:** generated realistic school-registration data in Python and built Tableau dashboards on it
 
 #### ⭐ Featured project
